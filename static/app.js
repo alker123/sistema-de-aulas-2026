@@ -1,4 +1,4 @@
-import { db } from "../firebase.js";
+import { db } from "./firebase.js";
 import { ref, set, get, update } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-database.js";
 
 // --- Variáveis Globais ---
